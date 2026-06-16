@@ -1,0 +1,37 @@
+{
+  "name": "mcp-vision-router",
+  "version": "1.0.0",
+  "description": "Configurable MCP server for image, audio, and video recognition using multimodal vision models with multi-provider support",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-vision-router": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "vision",
+    "image-recognition",
+    "audio-recognition",
+    "video-recognition",
+    "multimodal",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
