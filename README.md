@@ -21,7 +21,24 @@ A configurable MCP server for image, audio, and video recognition using multimod
 
 ### Installation
 
+#### Option A: npx (Recommended)
+
+No installation needed, directly register with Claude Code:
+
 ```bash
+claude mcp add vision --scope user \
+  --env VISION_API_KEY="your-api-key" \
+  --env VISION_API_BASE="https://api.xiaomimimo.com/v1" \
+  --env VISION_MODEL="mimo-v2-omni" \
+  --env VISION_AUTH_TYPE="api-key" \
+  -- npx github:linzxlinzx/mcp-vision-router
+```
+
+#### Option B: Clone and Build
+
+```bash
+git clone https://github.com/linzxlinzx/mcp-vision-router.git
+cd mcp-vision-router
 npm install
 npm run build
 ```
@@ -36,7 +53,7 @@ claude mcp add vision --scope user \
   --env VISION_API_BASE="https://api.xiaomimimo.com/v1" \
   --env VISION_MODEL="mimo-v2-omni" \
   --env VISION_AUTH_TYPE="api-key" \
-  -- node /path/to/mcp-vision-router/dist/index.js
+  -- npx github:linzxlinzx/mcp-vision-router
 ```
 
 | Variable | Required | Default | Description |
@@ -85,7 +102,7 @@ claude mcp add vision --scope user \
   --env MIMO_API_KEY="your-mimo-key" \
   --env QWEN_API_KEY="your-qwen-key" \
   --env VISION_PROVIDERS_FILE="/path/to/providers.json" \
-  -- node /path/to/mcp-vision-router/dist/index.js
+  -- npx github:linzxlinzx/mcp-vision-router
 ```
 
 ### Usage
@@ -136,7 +153,24 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ### 安装
 
+#### 方式一：npx 直接使用（推荐）
+
+无需安装，直接注册到 Claude Code：
+
 ```bash
+claude mcp add vision --scope user \
+  --env VISION_API_KEY="你的 API Key" \
+  --env VISION_API_BASE="https://api.xiaomimimo.com/v1" \
+  --env VISION_MODEL="mimo-v2-omni" \
+  --env VISION_AUTH_TYPE="api-key" \
+  -- npx github:linzxlinzx/mcp-vision-router
+```
+
+#### 方式二：克隆并构建
+
+```bash
+git clone https://github.com/linzxlinzx/mcp-vision-router.git
+cd mcp-vision-router
 npm install
 npm run build
 ```
@@ -151,7 +185,7 @@ claude mcp add vision --scope user \
   --env VISION_API_BASE="https://api.xiaomimimo.com/v1" \
   --env VISION_MODEL="mimo-v2-omni" \
   --env VISION_AUTH_TYPE="api-key" \
-  -- node /path/to/mcp-vision-router/dist/index.js
+  -- npx github:linzxlinzx/mcp-vision-router
 ```
 
 | 变量 | 必需 | 默认值 | 说明 |
@@ -200,7 +234,7 @@ claude mcp add vision --scope user \
   --env MIMO_API_KEY="你的 MIMO Key" \
   --env QWEN_API_KEY="你的 Qwen Key" \
   --env VISION_PROVIDERS_FILE="/path/to/providers.json" \
-  -- node /path/to/mcp-vision-router/dist/index.js
+  -- npx github:linzxlinzx/mcp-vision-router
 ```
 
 ### 使用
