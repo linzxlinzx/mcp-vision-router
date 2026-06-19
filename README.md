@@ -130,6 +130,17 @@ Use qwen to analyze this image: /path/to/photo.jpg
 
 All tools accept an optional `provider` parameter to select which vision provider to use.
 
+### Claude Code Skill
+
+This project includes a built-in Claude Code skill (`.claude/skills/mcp-vision-router.md`). When users mention keywords like "image analysis", "vision recognition", "audio transcription" etc. in any Claude Code session, the AI will automatically guide them through installation and usage.
+
+To use the skill in another project, simply copy the skill file:
+
+```bash
+mkdir -p /your/project/.claude/skills
+cp .claude/skills/mcp-vision-router.md /your/project/.claude/skills/
+```
+
 ### License
 
 MIT License - see [LICENSE](LICENSE) for details.
@@ -261,6 +272,17 @@ claude mcp add vision --scope user \
 | `list_providers` | 列出所有已配置的 provider |
 
 所有工具都支持可选的 `provider` 参数来选择使用哪个视觉 provider。
+
+### Claude Code 技能
+
+本项目内置了 Claude Code 技能文件（`.claude/skills/mcp-vision-router.md`）。用户在任何 Claude Code 会话中提到"图片分析"、"视觉识别"、"音频转录"等关键词时，AI 会自动引导安装和使用。
+
+如需在其他项目中使用该技能，只需复制技能文件：
+
+```bash
+mkdir -p /your/project/.claude/skills
+cp .claude/skills/mcp-vision-router.md /your/project/.claude/skills/
+```
 
 ### 许可证
 
